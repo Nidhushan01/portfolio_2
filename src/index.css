@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* You can keep custom global styles here if you want */
+body {
+  background-color: #000;
+  color: white;
+}
